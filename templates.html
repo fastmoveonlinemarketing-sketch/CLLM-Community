@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Templates – Corporate LLM Community</title>
+<meta name="description" content="Durchsuche 50+ sofort nutzbare AI-Workflow-Templates. Filtere nach Kategorie und Schwierigkeit, clone direkt in Corporate LLM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><span class="logo-mark">C</span><span>Corporate LLM <span class="dim">Community</span></span></a>
+    <nav class="nav-links">
+      <div class="nav-item has-mega">
+        <button class="nav-trigger" data-res>Ressourcen <span class="caret"></span></button>
+        <div class="mega">
+          <div class="mega-featured">
+            <a class="mega-feature" href="templates.html"><span class="mega-ic">🧩</span><span class="mt"><b>Templates</b><span>Sofort nutzbare Workflows</span></span></a>
+            <a class="mega-feature" href="academy.html"><span class="mega-ic">🎓</span><span class="mt"><b>Academy</b><span>Lerne in 4 Modulen</span></span></a>
+          </div>
+          <div class="mega-cols">
+            <div class="mega-col">
+              <div class="mega-col-h">Templates</div>
+              <a class="mega-link" href="templates.html"><b>Alle Templates</b><span>50+ Workflows durchsuchen</span></a>
+              <a class="mega-link" href="templates.html"><b>Trending</b><span>Beliebt diese Woche</span></a>
+              <a class="mega-link" href="templates.html"><b>Nach Kategorie</b><span>E-Mail, Daten, Content …</span></a>
+            </div>
+            <div class="mega-col">
+              <div class="mega-col-h">Academy</div>
+              <a class="mega-link" href="academy.html"><b>Alle Module</b><span>18 Min. Video-Coaching</span></a>
+              <a class="mega-link" href="academy.html#module-1"><b>Getting Started</b><span>Dein erstes Workflow</span></a>
+            </div>
+            <div class="mega-col">
+              <div class="mega-col-h">Guides</div>
+              <a class="mega-link" href="guides.html"><b>Alle Guides</b><span>How-Tos &amp; Best Practices</span></a>
+              <a class="mega-link" href="guides.html"><b>RAG für Anfänger</b><span>Schritt für Schritt</span></a>
+              <a class="mega-link" href="guides.html"><b>DSGVO &amp; KI</b><span>Was du wissen musst</span></a>
+            </div>
+          </div>
+          <div class="mega-foot"><span>🔒 100% DSGVO-konform · EU-Hosting</span><a href="academy.html">Jetzt loslegen →</a></div>
+        </div>
+      </div>
+      <a href="case-studies.html" data-nav="case-studies.html">Case Studies</a>
+      <a href="creators.html" data-nav="creators.html">Creators</a>
+      <a href="forum.html" data-nav="forum.html">Forum</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="https://app.corporatellm.de/login" class="btn btn-ghost btn-sm">Anmelden</a>
+      <a href="https://app.corporatellm.de/sign-up" class="btn btn-primary btn-sm">Kostenlos starten</a>
+      <button class="burger" id="burger" aria-label="Menü"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mm-label">Ressourcen</div>
+    <a href="templates.html">Templates</a>
+    <a href="guides.html">Guides</a>
+    <a href="academy.html">Academy</a>
+    <div class="mm-label">Community</div>
+    <a href="case-studies.html">Case Studies</a>
+    <a href="creators.html">Creators</a>
+    <a href="forum.html">Forum</a>
+    <div class="m-actions"><a href="https://app.corporatellm.de/login" class="btn btn-ghost btn-sm">Anmelden</a><a href="https://app.corporatellm.de/sign-up" class="btn btn-primary btn-sm">Starten</a></div>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Templates</span></div>
+    <h1>Template-Bibliothek</h1>
+    <p>Sofort nutzbare AI-Workflows zum Copy-Paste und direkten Clonen in Corporate LLM.</p>
+  </div>
+</div>
+
+<section style="padding-top:36px">
+  <div class="wrap">
+    <div class="searchbar">
+      <div class="search-input">
+        <span style="font-size:1.1rem">🔍</span>
+        <input type="text" placeholder="Templates durchsuchen – z. B. Cold Email, RAG, Content...">
+        <button class="btn btn-primary btn-sm">Suchen</button>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Kategorie:</span>
+        <span class="chip active">Alle</span><span class="chip">E-Mail</span><span class="chip">Content</span><span class="chip">Daten</span><span class="chip">Automation</span><span class="chip">Finanzen</span>
+        <span class="sep"></span>
+        <span class="filter-label">Schwierigkeit:</span>
+        <span class="chip active">Alle</span><span class="chip">Einfach</span><span class="chip">Mittel</span><span class="chip">Fortgeschritten</span>
+      </div>
+    </div>
+
+    <div class="results-count">📊 <b>234</b> Templates · sortiert nach <b>Trending</b></div>
+
+    <div class="grid grid-3">
+      <div class="card"><div class="card-thumb"><span class="ic">✉️</span><span class="badge-cat">E-Mail</span></div><div class="card-body"><h4>Automatisierte Cold-Email</h4><p class="desc">Personalisierte Cold-Emails aus Prospect-Daten generieren.</p><div class="by">von <b>@maxmustermann</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>342</b></span><span>🔄 <b>1.2k</b></span></div><span class="diff">Mittel</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">📱</span><span class="badge-cat">Content</span></div><div class="card-body"><h4>Social Media Post Generator</h4><p class="desc">Erstelle Posts für LinkedIn, Instagram & X in Sekunden.</p><div class="by">von <b>@freelancer123</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>289</b></span><span>🔄 <b>980</b></span></div><span class="diff">Einfach</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">📄</span><span class="badge-cat">Daten</span></div><div class="card-body"><h4>PDF Parser & Rechnungs-Extraktion</h4><p class="desc">Extrahiere strukturierte Daten aus PDFs und Rechnungen.</p><div class="by">von <b>@datatim</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>256</b></span><span>🔄 <b>760</b></span></div><span class="diff">Fortgeschritten</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">📰</span><span class="badge-cat">Content</span></div><div class="card-body"><h4>Newsletter Content Ideation</h4><p class="desc">Themen, Hooks und Gliederungen für deinen Newsletter.</p><div class="by">von <b>@anna_weber</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>214</b></span><span>🔄 <b>690</b></span></div><span class="diff">Einfach</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">💬</span><span class="badge-cat">Automation</span></div><div class="card-body"><h4>Customer Support Automation</h4><p class="desc">Beantworte wiederkehrende Support-Anfragen automatisch.</p><div class="by">von <b>@sarah.k</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>198</b></span><span>🔄 <b>645</b></span></div><span class="diff">Mittel</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">🔗</span><span class="badge-cat">Content</span></div><div class="card-body"><h4>LinkedIn Outreach Generator</h4><p class="desc">Personalisierte LinkedIn-Nachrichten für mehr Antworten.</p><div class="by">von <b>@maxmustermann</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>176</b></span><span>🔄 <b>590</b></span></div><span class="diff">Einfach</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">🧾</span><span class="badge-cat">Finanzen</span></div><div class="card-body"><h4>Bulk E-Mail Personalisierung</h4><p class="desc">Personalisiere hunderte E-Mails mit Variablen & Daten.</p><div class="by">von <b>@anna_weber</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>164</b></span><span>🔄 <b>1.1k</b></span></div><span class="diff">Mittel</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">📊</span><span class="badge-cat">Daten</span></div><div class="card-body"><h4>Daten-Klassifizierung für SMBs</h4><p class="desc">Kategorisiere Datensätze automatisch nach Regeln.</p><div class="by">von <b>@datatim</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>142</b></span><span>🔄 <b>480</b></span></div><span class="diff">Fortgeschritten</span></div></div></div>
+      <div class="card"><div class="card-thumb"><span class="ic">❓</span><span class="badge-cat">Daten</span></div><div class="card-body"><h4>FAQ Generator aus Dokumenten</h4><p class="desc">Erzeuge fertige FAQ-Sektionen aus deinen Docs.</p><div class="by">von <b>@leo.docs</b></div><div class="card-foot"><div class="stats"><span>⭐ <b>118</b></span><span>🔄 <b>410</b></span></div><span class="diff">Mittel</span></div></div></div>
+    </div>
+
+    <div class="pagination">
+      <a href="#">←</a><a href="#" class="active">1</a><a href="#">2</a><a href="#">3</a><a href="#">…</a><a href="#">12</a><a href="#">→</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><a href="index.html" class="logo"><span class="logo-mark">C</span><span>Corporate LLM <span class="dim">Community</span></span></a><p>Entdecke AI-Workflows. Lerne von der Community. Baue deine Zukunft. 100% EU-Hosting, DSGVO-konform.</p></div>
+      <div class="foot-col"><h5>Ressourcen</h5><a href="templates.html">Templates</a><a href="guides.html">Guides</a><a href="academy.html">Academy</a></div>
+      <div class="foot-col"><h5>Community</h5><a href="case-studies.html">Case Studies</a><a href="creators.html">Creators</a><a href="forum.html">Forum</a><a href="#">FAQ</a></div>
+      <div class="foot-col"><h5>Rechtliches</h5><a href="https://www.corporatellm.de/datenschutz">Datenschutz</a><a href="https://www.corporatellm.de/agb">AGB</a><a href="https://www.corporatellm.de/impressum">Impressum</a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Corporate LLM Community · RelationFlow Ltd. Alle Rechte vorbehalten.</span><div class="socials"><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X">𝕏</a></div></div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
